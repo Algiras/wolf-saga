@@ -32,7 +32,7 @@ Berniukas pakilo. Nė nepasisveikinęs pasisuko į lentynos liepsną ir tyliai, 
 
 — Jos pilkos, — tarė jis. Jis kalbėjo prie pat dešinės Vytauto ausies, nes iš kažkur žinojo, kad ši girdi geriau. Niekas jam to nesakė. — Ar tai Kalvis?
 
-Vytautas ilgai tylėjo. Jam atrodė, kad viskas, ką jis nešėsi nuo lygumos, ėmė kristi į vieną vietą ir ten sustojo.
+Vytautas ilgai tylėjo. Jam atrodė, kad viskas, ką jis nešėsi nuo lygumos, krito į vieną vietą ir ten sustojo.
 
 — Taip, — pasakė jis. — Ir kiti.
 
@@ -76,11 +76,11 @@ Pušis išėjo į Dykrą, ir Spyglys tai papasakojo tik todėl, kad Vytautas pak
 
 — Du jauni ir aš. Ir Kirmėlė. — Spyglys sudvejojo. — Jis rūsyje dabar elgiasi lengvai. Nebeprisimena, už ką turėtų kaltinti save.
 
-Vytautas linktelėjo. Jis pagalvojo, kad turi mokėti gedėti dėl visų, kuriuos praranda, ir kad to niekada nemokėjo. Per daug vardų. Per daug pelenų.
+Vytautas linktelėjo. Turi mokėti gedėti dėl visų, kuriuos praranda — ir to niekada nemokėjo. Per daug vardų. Per daug pelenų.
 
 — Kada jūs sužinojote? Apie Kalvį.
 
-— Tą pačią naktį. Visi, kas buvome čia. — Spyglys žiūrėjo į savo rankas. — Pirmiausia šaltis, paskui tuštuma, šviežia kaip žaizda. Tada berniukas atsistojo ir pasakė: „Jie atėjo namo.“ Ir pelenai jo šukėje, ne ugnis, o pelenai, užsiliepsnojo savaime.
+— Tą pačią naktį. Visi, kas buvome čia. — Spyglys žiūrėjo į rankas. — Pirmiausia šaltis, paskui tuštuma, šviežia kaip žaizda. Tada berniukas atsistojo ir pasakė: „Jie atėjo namo.“ Ir pelenai jo šukėje, ne ugnis, o pelenai, užsiliepsnojo savaime.
 
 — Ar jis dar ką nors sakė?
 
@@ -90,7 +90,7 @@ Vytautas įsižiūrėjo į liepsną: ausyse gaudė kažkas tolimo, panašaus į 
 
 ---
 
-Laiškas gulėjo ant stalo jo kambaryje, kur jį, matyt, Ona padėjo prieš savaitę ir kur niekas nedrįso jo išnešti. Antspaude buvo erelis ir raitelis, ir kanceliarijos ranka užrašyta: *Didžiajam kunigaikščiui Vytautui*. Tačiau viduje gulė kita — įkypos, plunksną per smarkiai spaudžiančios ir rašyti nemėgstančios rankos — eilutės.
+Laiškas gulėjo ant stalo jo kambaryje, kur jį, matyt, Ona padėjo prieš savaitę ir kur niekas nedrįso jo išnešti. Antspaude buvo erelis ir raitelis, ir kanceliarijos ranka užrašyta: *Didžiajam kunigaikščiui Vytautui*. Tačiau viduje eilutes buvo išvedusi kita ranka — įkypai, per smarkiai spausdama plunksną, tarsi nenoromis.
 
 Jis atplėšė antspaudą ir negalėjo perskaityti.
 
@@ -98,7 +98,7 @@ Raidės plaukė prieš akis — ne išblukusios, o tarsi nugrimzdusios giliai po
 
 — Duok.
 
-Tarpduryje stovėjo Ona — atvirose duryse nesigirdėjo žingsnių, tad Vytautas nė nepajuto, kada žmona įėjo. Pilka suknia, sidabrinė segė, kadaise po tinkleliu slėpti, o dabar laisvai ant pečių krintantys plaukai, kuriuose švietė dar daugiau sidabro, nei buvo įstrigę atmintyje; jai jau buvo per keturiasdešimt. Priėjusi paėmė laišką iš vyro pirštų nė nepakėlusi akių į veidą, pasisuko į žvakę ir ėmė skaityti balsu. Žodžiai sklido kambaryje tarsi niekieno nešaukti, ir Vytautas klausėsi jų lyg tėkmės ant upės kranto.
+Tarpduryje stovėjo Ona — atvirose duryse nesigirdėjo žingsnių, tad Vytautas nė nepajuto, kada žmona įėjo. Pilka suknia, sidabrinė segė, kadaise po tinkleliu slėpti, o dabar laisvai ant pečių krintantys plaukai, kuriuose švietė dar daugiau sidabro, nei buvo įstrigę atmintyje; jai jau buvo per keturiasdešimt. Priėjusi paėmė laišką iš vyro pirštų nė nepakėlusi akių į veidą, pasisuko į žvakę ir skaitė balsu. Žodžiai sklido kambaryje tarsi niekieno nešaukti, ir Vytautas klausėsi jų lyg tėkmės ant upės kranto.
 
 — *Pusbroli. Jadvyga mirė. Žinai tai, ir žinai apie Spytką, ir žinai viską, kas įvyko prie Vorsklos, geriau už mane. Rašau tau, nes ji paprašė. Ji paprašė, kad su tavimi nekalbėčiau karaliaus balsu. Aš nemoku kitu, bet bandau.* — Ona stabtelėjo vieną atodūsį ir skaitė toliau, tuo pačiu lygiu tonu. — *Yra kažkas, ką turiu tau pasakyti. Nežinau kaip. Negaliu to užrašyti. Atvažiuok, kai galėsi, arba aš atvažiuosiu pas tave, kai galėsiu. Mano karūna šiandien yra tik raštas, kurį kiti gali perskaityti kaip nori. Bet mano pusbrolis gyvas, ir tai kažkas. Jogaila.*
 
@@ -110,7 +110,7 @@ Iš pradžių Ona nepratarė nė žodžio — tik pažvelgė vyrui tiesiai į ve
 
 Ona nė nekrustelėjo; veidas nei suminkštėjo, nei sukietėjo, tik kažkur giliai jame perbėgo virpulys it ratilai po įmesto akmens. Žmona išsyk perprato ne vien patį klausimą, bet ir už jo slypinčią kainą. Atsakymo nebuvo.
 
-Tylėdama žvelgė į jį tol, kol Vytautui pasidarė sunku atlaikyti tą žvilgsnį. Paskui be žodžių suėmė pilką, sugrubusią, pelenais suteptą jo plaštaką į abu savo delnus ir tvirtai suspaudė, nenuleisdama akių.
+Tylėdama žvelgė į jį tol, kol Vytautui pasidarė sunku atlaikyti tą žvilgsnį. Paskui be žodžių suėmė pilką, sugrubusią, pelenais suteptą jo plaštaką į abu delnus ir tvirtai suspaudė, nenuleisdama akių.
 
 Tai buvo viskas.
 
@@ -120,7 +120,7 @@ Ryte koridoriuje prie Onos durų jau laukė žmonės. Vytautas pamatė juos iše
 
 — Tas arklys buvo vienintelis, — pasakė senis. — Jį paėmė su vežimu. Sūnus taip pat išėjo. Dėl sūnaus jau prašiau. Dabar prašau arklio, kol žemė dar minkšta.
 
-Moteris su sulankstytu pergamentu parodė jį Onai: ten buvo užrašyta, kad jos vyras gyvas. Ji norėjo žinoti, kiek laiko toks raštas galioja, jeigu žmogus vis tiek negrįžta.
+Moteris su sulankstytu pergamentu parodė jį Onai: ten užrašyta, kad jos vyras gyvas. Ji norėjo žinoti, kiek laiko toks raštas galioja, jeigu žmogus vis tiek negrįžta.
 
 Ona liepė ūkvedžiui nuvesti senį į arklides: dar vakar ten stovėjo darbui tinkamas arklys.
 

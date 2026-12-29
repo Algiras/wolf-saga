@@ -6,7 +6,7 @@
 
 **Leidėjas:** Algimantas Krasauskas.
 
-Bibliografinė informacija pateikiama Lietuvos integralios bibliotekų informacinės sistemos (LIBIS) portale [ibiblioteka.lt](https://ibiblioteka.lt/).
+Bibliografinė informacija pateikiama Lietuvos integralios bibliotekų informacijos sistemos (LIBIS) portale [ibiblioteka.lt](https://ibiblioteka.lt/).
 
 Šis kūrinys yra licencijuojamas pagal **Creative Commons Nurodymas-Nekomercinis-DalijimasisTuoPačiu 4.0 Tarptautinę licenciją (CC BY-NC-SA 4.0)**.
 
@@ -31,7 +31,7 @@ Pilnas licencijos tekstas: <https://creativecommons.org/licenses/by-nc-sa/4.0/le
 
 **Viršelio dizainas ir iliustracijos:** Algimantas Krasauskas.\
 **Leidimo vieta:** Vilnius, Lietuva.  
-**Data:** 2026 m. spalis.  
+**Data:** 2026 m. gruodis.  
 
 ---
 

@@ -22,7 +22,7 @@ Jokūbas pažvelgė į jį.
 
 Po daugelio metų kažkas vėl pavadino Kalvį tėvu, ir nebuvo aišku — iš pagarbos ar iš baimės.
 
-Spyglio nešamas molinis indas svėrė mažiau nei įprastai. Keturias naktis žingsniavo iš Trakų, ir kas vakarą jaunuolis priglausdavo delną prie dangtelio, tikrindamas, ar viduje dar rusena gyvastis. Pelenus pasėmė iš sausojo rūsio, nuo neminimosios ugnies, kurios bet koks išneštas žiupsnis silpnino patį sergėtoją. Ištiesęs tvirtą ranką, kunigaikštis apie kainą neužsiminė, tačiau Kalvis matė valdovą vėliau atidžiai apžiūrinėjant sustingusius pirštus.
+Spyglio nešamas molinis indas svėrė mažiau nei įprastai. Keturias naktis jie žingsniavo iš Trakų, ir kas vakarą jaunuolis priglausdavo delną prie dangtelio, tikrindamas, ar viduje dar rusena gyvastis. Pelenus pasėmė iš sausojo rūsio, nuo neminimosios ugnies, kurios bet koks išneštas žiupsnis silpnino patį sergėtoją. Ištiesęs tvirtą ranką, kunigaikštis apie kainą neužsiminė, tačiau Kalvis matė valdovą vėliau atidžiai apžiūrinėjant sustingusius pirštus.
 
 ---
 
@@ -42,7 +42,7 @@ Marcė ilgai tylėjo, žiūrėdama į rankas.
 
 Tuo klausinėjimas ir baigėsi. Kalvis pakilo nuo rentinio — tą pačią bėdą girdėjo daugelyje kaimų nuo pat 1387-ųjų, kai kunigai uždraudė šnekinti mirusiuosius. Žmonės čia nebuvo kalti; ant kapų tiesiog nebeliko ko padėti.
 
-Duobė žiojėjo už ketvirčio mylios, žemoje laukymėje tarp stagarų ir karklų kerų. Kapavietės nežymėjo nei akmuo, nei kryžius — vien apvali įduba velėnoje. Suklupęs Kalvis priglaudė delną prie įšalo: gelmė stingdė šuliniu ir tolygiai tvinkčiojo, tarsi po ledu nardytų žuvų tuntai.
+Duobė žiojėjo už ketvirčio mylios, žemoje laukymėje tarp stagarų ir karklų kerų. Kapavietės nežymėjo nei akmuo, nei kryžius — vien apvali įduba velėnoje. Suklupęs Kalvis priglaudė delną prie įšalo: gelmė stingdė it šulinio vanduo ir tolygiai tvinkčiojo, tarsi po ledu nardytų žuvų tuntai.
 
 — Gal šimtas, — tarė jis. — Gal daugiau.
 
@@ -78,7 +78,7 @@ Kalvis galėjo liepti supilti pelenus atgal, bet tik paėmė ilgąjį kablį ir 
 
 Jaunasis užrišo odos kampus ir įsidėjo ryšulėlį po kailiu. Indą su likusiais pelenais Kalvis paėmė pats.
 
-Vienam iš būrio teko gulti masalu. Taip reikalauja Žodis: eina tas, kuris pasisiūlo pirmas. Kalvis laukė, kol kas nors prabils, nes pats skirti nenorėjo. Dvidešimtmetis Žirnis dar nespėjusiu pabalti raudonu rėžiu ant gerklės jau pravėrė lūpas, tačiau Kirmėlė užbėgo už akių.
+Vienam iš būrio teko gulti masalu. Taip reikalauja Žodis: eina tas, kuris pasisiūlo pirmas. Kalvis laukė, kol kas nors prabils, nes pats skirti nenorėjo. Dvidešimtmetis Žirnis, dar nespėjusiu pabalti raudonu rėžiu ant gerklės, jau pravėrė lūpas, tačiau Kirmėlė užbėgo už akių.
 
 — Aš.
 
@@ -96,7 +96,7 @@ Naktis buvo giedra ir žvaigždėta, tokia šalta, kad medžiai traškėjo. Mėn
 
 Jie atėjo vidurnaktį.
 
-Kalvis pastebėjo juos ne akimis, o nosimi. Dvelkė karšta geležimi ir šaltu vandeniu: kaitinto metalo, įmerkto į gesintuvą. Ordino kvapas. Paskui pro dilgėlynus išniro pirmas siluetas, paskui du, paskui visa gretų eilė, einanti tokiu žingsniu, kokiu eina rikiuotė į mūšį. Vieni buvo apsisiautę sutrūnijusiais kailiais, kiti vilkėjo grandininius marškinius, kurių rūdys žalsvėjo kaip kerpės. Pagonys ir kryžiuočiai, petys petin, nebesiskiriantys. Sniege paskui juos likdavo šerkšno pėdos, ir jose šerkšnas skleidėsi it balti žiedai.
+Kalvis pastebėjo juos ne akimis, o nosimi. Dvelkė karšta geležimi ir šaltu vandeniu: kaitinto metalo, įmerkto į grūdinimo lovį. Ordino kvapas. Paskui pro dilgėlynus išniro pirmas siluetas, paskui du, paskui visa gretų eilė, einanti tokiu žingsniu, kokiu eina rikiuotė į mūšį. Vieni buvo apsisiautę sutrūnijusiais kailiais, kiti vilkėjo grandininius marškinius, kurių rūdys žalsvėjo kaip kerpės. Pagonys ir kryžiuočiai, petys petin, nebesiskiriantys. Sniege paskui juos likdavo šerkšno pėdos, ir jose šerkšnas skleidėsi it balti žiedai.
 
 Jie nekvėpavo.
 
@@ -112,7 +112,7 @@ Kitas, ir dar kitas. Laužas įsiliepsnojo, ir ugnis šovė aukštyn žalia, o n
 
 Tada Žirnis suklydo.
 
-Jis nešė naują glėbį kadagių ir užkliuvo už laužo šono, ir koja pasisuko į šalį. Pelenų žiedo kraštas, už kurio jis užkliuvo, pasibarstė pilkais lašais. Linija nutrūko kaip siūlas. Trys mirusieji, stovėję arčiausiai, peržengė ją vienu žingsniu.
+Jis nešė naują glėbį kadagių ir užkliuvo už laužo šono, ir koja pasisuko į šalį. Pelenų žiedo kraštas po jo padu pažiro pilkomis dulkėmis. Linija nutrūko kaip siūlas. Trys mirusieji, stovėję arčiausiai, peržengė ją vienu žingsniu.
 
 Kirmėlė šūktelėjo ne iš skausmo, o iš nuostabos.
 
@@ -246,7 +246,7 @@ Berniukas linktelėjo.
 
 Vaikas žengė pirmyn, ištiesė molinį dugnelį, ir mažoji žarija įsiliejo į didžiąją liepsną it du vandens lašai. Delne liko tuščias molis. Lentynoje šoktelėjęs atšvaitas nušvietė Žiežirbos skruostus, tačiau mažylis nė nekrūptelėjo — tik tyliai šnipštelėjo „ačiū“, lyg grąžinęs paskolą.
 
-Vytautas neatsigręžė ir nepastebėjo prie durų stovinčio Kalvio — žvelgė į vaiką tarsi į mirusio artimojo atvaizdą. Kalvis, kuris negalėjo verkti, atsirėmė į staktą, ir kažkas jo krūtinėje, suspausta nuo 1382-ųjų, atlėgo.
+Vytautas neatsigręžė ir nepastebėjo prie durų stovinčio Kalvio — žvelgė į vaiką tarsi į mirusio artimojo atvaizdą. Kalvis, kuris negalėjo verkti, atsirėmė į staktą, ir kažkas jo krūtinėje, suspaustas nuo 1382-ųjų, atlėgo.
 
 Kalvis atsisėdo ant viršutinės pakopos nugara į duris. Po trylikos metų pagaliau nebeužsklendė durų, o jas saugojo.
 

@@ -4,7 +4,7 @@
 
 Brolis Hermanas skaičiavo tvarsčius, kai rūkas šilo.
 
-Taip Hermanas viską prisimins vėliau, jei kada nors dar sugebės ką nors prisiminti: ne ragų ir ne vėliavų, o savąsias rankas po vilnoniu apsiaustu. Plaštakos tapo šiltos. Rytas išaušo rugsėjo žvarba, už alksnių upė dvokė šaltu moliu, žolė brastos pakraštyje mirko rasoje, o prie ligonių vežimo budintis brolis jautė iš krūtinės į pirštus srūvantį karštį — lygų ir tylų, tarsi nuo įkaitintos kalvės sienos. Tą kaitrą pažinojo nuo pat dienos, kai Viljandžio pilies kieme pirmą kartą užsisegė baltą apsiaustą su juodu kryžiumi, ir per dvidešimt dvejus metus nė sykio nesusimąstė, kad kitiems žmonėms jos nebūna.
+Taip Hermanas viską prisimins vėliau, jei kada nors dar sugebės ką nors prisiminti: ne ragus ir ne vėliavas, o savąsias rankas po vilnoniu apsiaustu. Plaštakos tapo šiltos. Rytas išaušo rugsėjo žvarba, už alksnių upė dvokė šaltu moliu, žolė brastos pakraštyje mirko rasoje, o prie ligonių vežimo budintis brolis jautė iš krūtinės į pirštus srūvantį karštį — lygų ir tylų, tarsi nuo įkaitintos kalvės sienos. Tą kaitrą pažinojo nuo pat dienos, kai Viljandžio pilies kieme pirmą kartą užsisegė baltą apsiaustą su juodu kryžiumi, ir per dvidešimt dvejus metus nė sykio nesusimąstė, kad kitiems žmonėms jos nebūna.
 
 Hermanas tarnavo ligonių broliu — seržantu, ne riteriu: Rygos kubilių meistro sūnus buvo išmokęs atpjauti koją taip, kad sužeistasis išgyventų, ir darbuotis nė nesudrebant rankai. Vežime gulėjo actas, medus, lino juostos, dvi geležys, pjūklas ir statinaitė vyno, kurio niekas neprašydavo prieš mūšį, nes prieš kautynes Ordino vyrai neprašydavo nieko. Baimės broliai nepažinojo. Kunigai tai vadino Dievo ramybe; pats Hermanas nevadino niekaip — tas tvirtumas tiesiog tūnojo viduje it kaulas.
 
@@ -12,11 +12,11 @@ Priešais vežimą, ant nuo rasos pajuodusios pievos, rikiavosi eilės. Keturi �
 
 Pro vežimą vienui vienas prajojo magistras Kerskorfas — senas, perdžiūvęs, pailgo veido; per visus tarnybos metus Hermanas regėjo jį vos triskart ir nė sykio nematė nei besijuokiant, nei keikiantis.
 
-— Broli, — tarė meistras, nesustodamas. — Jei šiandien nereikės tavo vežimo, aš tave pagirsiu.
+— Broli, — tarė magistras, nesustodamas. — Jei šiandien nereikės tavo vežimo, aš tave pagirsiu.
 
-— Taip, meistre.
+— Taip, magistre.
 
-— Reikės, — pasakė meistras tuo pačiu balsu ir nujojo.
+— Reikės, — pasakė magistras tuo pačiu balsu ir nujojo.
 
 ---
 
@@ -58,7 +58,7 @@ Reizų raiteliai. Apie juos Hermanui teko girdėti tik senų vienuolių šnabžd
 
 Kolona traukė tiesiai į brastą. Priekyje su senu skydu, ant kurio dar ryškėjo trys kalavijai, jojo aukštas, žmogaus pavidalą seniai praradęs vedlys; pasiekęs tėkmę, sustabdė žirgą.
 
-Žirgas nesuprato. Jis ėjo į vandenį kaip eina į sniegą, per šimtą metų pripratusiu žingsniu, ir sustojo prie kranto, kaip sustoja prie bedugnės. Žirnaja tekėjo juoda ir gyva tarp alksnių, rugsėjo vandeniu, ir nebuvo užšalusi. Nė viena reiza niekada nevyko nesulaukusi šalnų: joms reikėjo ledo ir kietos žemės, ir per šimtą metų žiemą jos kirsdavo kiekvieną upę, nė nepastebėdamos, kad tai upė.
+Žirgas nesuprato. Jis ėjo į vandenį, kaip eina į sniegą, per šimtą metų pripratusiu žingsniu, ir sustojo prie kranto, kaip sustoja prie bedugnės. Žirnaja tekėjo juoda ir gyva tarp alksnių, rugsėjo vandeniu, ir nebuvo užšalusi. Nė viena reiza niekada nevyko nesulaukusi šalnų: joms reikėjo ledo ir kietos žemės, ir per šimtą metų žiemą jos kirsdavo kiekvieną upę, nė nepastebėdamos, kad tai upė.
 
 Vedlys apsuko žirgą, vėl prijojo prie vandens ir vėl sustingo. Visa kolona — keli šimtai šmėkliškų raitelių — suko ratus palei tėkmę; iš jų krūtinių kilo žemas, veriantis gaudesys, tas pats, kurį nuo ryto skleidė ir Hermano broliai, tik dabar skambantis pilna jėga.
 
@@ -84,23 +84,23 @@ Užgriuvo baimė. Po dvidešimt dvejų metų sugrįžęs siaubas taip pakirto ke
 
 Aplinkui kautynės virto skerdynėmis. Į ratą įsikibęs kalvis sunkiai, trūkčiojamai šnopavo ir pravirko. Pievoje, kur ką tik stovėjo rikiuotė, vyrai šaukė — gyvais žmogiškais balsais, vaikystėje išmokta šneka tardami *mama*, *Dieve*, *pas Dievą*, ir Hermanas nebegalėjo suprasti, kodėl dar prieš akimirką tokia rauda atrodė neįmanoma.
 
-Brastos viduryje meistras Kerskorfas atsigręžė. Niekieno nebevaldomas žirgas sunkiai, šlapiai šnopavo. Senis suglumęs įsistebeilijo į savo atkištą ranką, tarsi ką tik prabudęs svetimoje menėje, paskui pakėlė akis ir vežimo šešėlyje ant kranto surado Hermaną.
+Brastos viduryje magistras Kerskorfas atsigręžė. Niekieno nebevaldomas žirgas sunkiai, šlapiai šnopavo. Senis suglumęs įsistebeilijo į savo atkištą ranką, tarsi ką tik prabudęs svetimoje menėje, paskui pakėlė akis ir vežimo šešėlyje ant kranto surado Hermaną.
 
-— Broli, — tarė meistras. Balsas atėjo aiškiai per vandenį, ir buvo labai tylus. — Man baisu.
+— Broli, — tarė magistras. Balsas atėjo aiškiai per vandenį, ir buvo labai tylus. — Man baisu.
 
 Hermanas pakilo ant nutirpusių kojų. Šmėstelėjo mintis bėgti, griebti iš vežimo tvarsčius, dar kuo nors padėti. Tą pačią akimirką į brastą įšuoliavo keli raiteliai su baltais ereliais ant skydų, ir pirmasis nė nepasukęs žirgo suvarė ietį magistrui į šoną.
 
 Meistras nesukrito išsyk — dar spėjo nustebęs pažvelgti į Hermaną it vaikas, netikėtai išvydęs savo paties kraują, kol žirgas pasviro ir raitelis nuslydo į srovę. Žirnaja tekėjo ir nešė jį žemyn tarp alksnių, ir jos negalėjo kirsti nei jo mirusieji, nei jo dievas.
 
-Hermanas puolė į brastą. Ledinis it vasario lietus vanduo siekė juosmenį; sugraibęs meistro galvą, brolis iškėlė ją virš srovės ir įsirėmęs keliais į dugną prilaikė glėbyje. Meistras kažką sakė, ir Hermanas nesuprato nė žodžio. Iš pradžių jam atrodė, kad tai *Pater noster*. Paskui, kad vardai. Vienas, du, trys, vokiški, trumpi, neužbaigti. Jis laikė jį, kol galva pasidarė sunki kaip akmuo.
+Hermanas puolė į brastą. Ledinis it vasario lietus vanduo siekė juosmenį; sugraibęs magistro galvą, brolis iškėlė ją virš srovės ir įsirėmęs keliais į dugną prilaikė glėbyje. Magistras kažką sakė, ir Hermanas nesuprato nė žodžio. Iš pradžių jam atrodė, kad tai *Pater noster*. Paskui, kad vardai. Vienas, du, trys, vokiški, trumpi, neužbaigti. Jis laikė jį, kol galva pasidarė sunki kaip akmuo.
 
 Raiteliai praėjo pro jį be kalavijų. Vienas pažvelgė žemyn, į baltą apsiaustą, į kryžių, į ligonių brolio skarą, kurią Hermanas užsirišo ryte, kad nereikėtų žiūrėti į kraują, ir paleido žirgą toliau.
 
 ---
 
-Jis neatsimins, kaip ištraukė meistrą į krantą. Atsimins tik tai, kad nenorėjo paleisti, ir kad galiausiai paleido, ir kad klūpėjo ant žolės šalia jo, nuleidęs rankas ant kelių, nes nežinojo, ką su jomis daryti.
+Jis neatsimins, kaip ištraukė magistrą į krantą. Atsimins tik tai, kad nenorėjo paleisti, ir kad galiausiai paleido, ir kad klūpėjo ant žolės šalia jo, nuleidęs rankas ant kelių, nes nežinojo, ką su jomis daryti.
 
-Saulė pasislinko. Kažkas, jis nežinojo, kas, ilgam paliko jį vieną. Ant brastos kranto gulėjo šimtai vyrų, kurių veidai buvo atsukti į dangų ir daugelis be žaizdų, ir tarp jų vaikščiojo jauni ginklanešiai, rinkdami ginklus, ir niekas nesikreipė į jį. Kažkur vienas ginklanešys graudžiai it mažylis šaukė *tėve*, ir Hermanas nebesuprato, ar šaukiantysis dar gyvas.
+Saulė pasislinko. Kažkas, jis nežinojo, kas, ilgam paliko jį vieną. Ant brastos kranto gulėjo šimtai vyrų, kurių veidai buvo atsukti į dangų ir kurių daugelis buvo be žaizdų, ir tarp jų vaikščiojo jauni ginklanešiai, rinkdami ginklus, ir niekas nesikreipė į jį. Kažkur vienas ginklanešys graudžiai it mažylis šaukė *tėve*, ir Hermanas nebesuprato, ar šaukiantysis dar gyvas.
 
 Kai temo, mirusieji vėl pajudėjo.
 
